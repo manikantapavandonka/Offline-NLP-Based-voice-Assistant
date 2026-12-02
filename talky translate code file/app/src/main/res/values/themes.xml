@@ -1,0 +1,16 @@
+<resources>
+    <!-- SPLASH SCREEN: First impression (Wow Factor) -->
+    <style name="Theme.OfflineVoiceAssistant" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ic_launcher_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.OfflineVoiceAssistant.Main</item>
+    </style>
+
+    <!-- MAIN APP: Post-splash Material3 stability -->
+    <style name="Theme.OfflineVoiceAssistant.Main" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/ic_launcher_background</item>
+        <item name="android:windowBackground">@color/ic_launcher_background</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+</resources>

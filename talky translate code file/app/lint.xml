@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- ML Kit and Whisper-JNI use native libraries not aligned to 16KB yet. 
+         This is a known issue for Play Store 2024+ which we waive for now as we don't control these libraries. -->
+    <issue id="Aligned16KB" severity="ignore" />
+</lint>

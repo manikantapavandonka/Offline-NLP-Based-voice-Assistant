@@ -1,0 +1,70 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with subtle gradient -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f9fbfc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0f4f8;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="boxGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e1f5fe;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="boxGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f3e5f5;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e8f5e9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c8e6c9;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-5" y="-5" width="110%" height="110%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" />
+      <feOffset dx="2" dy="2" result="offsetblur" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgGrad)" />
+
+  <!-- LEFT: Voice Input System -->
+  <g filter="url(#shadow)">
+    <rect x="100" y="100" width="220" height="180" rx="15" fill="url(#boxGrad1)" stroke="#01579b" stroke-width="2" />
+    <text x="210" y="140" font-family="Inter, sans-serif" font-size="20" font-weight="bold" fill="#01579b" text-anchor="middle">Voice Input</text>
+    <!-- Icon Placeholder Icons (Microphone/Earbud) -->
+    <circle cx="170" cy="200" r="25" fill="#4fc3f7" opacity="0.4" />
+    <circle cx="210" cy="210" r="20" fill="#4fc3f7" opacity="0.4" />
+    <circle cx="250" cy="200" r="25" fill="#4fc3f7" opacity="0.4" />
+    <text x="210" y="250" font-family="Inter, sans-serif" font-size="14" fill="#01579b" text-anchor="middle">Mic / Bluetooth SCO</text>
+  </g>
+
+  <!-- ARROW -->
+  <line x1="320" y1="190" x2="480" y2="190" stroke="#01579b" stroke-width="3" marker-end="url(#arrowhead)" />
+  <path d="M480,185 L500,190 L480,195 Z" fill="#01579b" />
+
+  <!-- RIGHT: Intelligence Engine (Processing) -->
+  <g filter="url(#shadow)">
+    <rect x="500" y="100" width="220" height="180" rx="15" fill="url(#boxGrad2)" stroke="#4a148c" stroke-width="2" />
+    <text x="610" y="140" font-family="Inter, sans-serif" font-size="20" font-weight="bold" fill="#4a148c" text-anchor="middle">Offline Engine</text>
+    <rect x="530" y="160" width="160" height="100" rx="10" fill="#f8bbd0" opacity="0.3" />
+    <text x="610" y="200" font-family="Inter, sans-serif" font-size="16" font-style="italic" fill="#4a148c" text-anchor="middle">Whisper STT</text>
+    <text x="610" y="230" font-family="Inter, sans-serif" font-size="16" font-style="italic" fill="#4a148c" text-anchor="middle">ML Kit Translation</text>
+  </g>
+
+  <!-- BOTTOM BAR: Local Management Hub -->
+  <g filter="url(#shadow)">
+    <rect x="100" y="420" width="620" height="100" rx="15" fill="url(#barGrad)" stroke="#1b5e20" stroke-width="2" />
+    <text x="410" y="460" font-family="Inter, sans-serif" font-size="20" font-weight="bold" fill="#1b5e20" text-anchor="middle">Source Model &amp; Intelligence Hub</text>
+    <text x="410" y="490" font-family="Inter, sans-serif" font-size="16" fill="#1b5e20" text-anchor="middle">Offline Weights • Cache • Performance Logs</text>
+  </g>
+
+  <!-- BOTTOM UP ARROW -->
+  <line x1="410" y1="420" x2="610" y2="280" stroke="#1b5e20" stroke-width="2" stroke-dasharray="8,5" />
+  <line x1="210" y1="420" x2="210" y2="280" stroke="#1b5e20" stroke-width="2" stroke-dasharray="8,5" />
+
+</svg>

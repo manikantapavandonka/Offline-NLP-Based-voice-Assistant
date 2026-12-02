@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Talky Translate</string>
+    <string name="app_crashed">App Crashed!</string>
+    <string name="crash_description">Please verify the error below and share it with the developer.</string>
+    <string name="copy_error">Copy Error</string>
+    <string name="restart_app">Restart App</string>
+</resources>

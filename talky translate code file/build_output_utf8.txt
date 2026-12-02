@@ -1,0 +1,109 @@
+﻿> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:kaptGenerateStubsDebugKotlin UP-TO-DATE
+> Task :app:kaptDebugKotlin UP-TO-DATE
+
+> Task :app:compileDebugKotlin FAILED
+./gradlew : e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/off
+linevoiceassistant/ui/HomeScreen.kt:54:42 Unresolved reference 'isBluetoothConnected'.
+At line:1 char:1
++ ./gradlew compileDebugKotlin > build_output.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (e: file:///D:/p...oothConnected'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:54:63 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:62:34 Unresolved reference 'universalModelPackage'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:62:56 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:70:39 Unresolved reference 'isAutoDownloading'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:70:57 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:71:38 Unresolved reference 'currentWordRange'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:71:55 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:87:42 Unresolved reference 'getFlagForLanguage'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:93:46 Unresolved reference 'cancelWhisperDownload'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:96:42 Unresolved reference 'toggleTwoWayMode'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:101:31 Unresolved reference 'lastModelError'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:101:46 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:102:46 Unresolved reference 'runManualDiagnostics'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:103:42 Unresolved reference 'testWhisperModelManual'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:109:42 Unresolved reference 'openRoutingPopup'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:110:43 Unresolved reference 'openDownloadPopup'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:111:45 Unresolved reference 'dismissRoutingPopup'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:112:46 Unresolved reference 'dismissDownloadPopup'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/HomeScreen.kt:113:48 Unresolved reference 'notifyPermissionsFinished'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/SettingsScreen.kt:71:25 Argument type mismatch: actual type is 'kotlin.String', but 
+'com.example.offlinevoiceassistant.model.ModelStatus' was expected.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/SettingsScreen.kt:82:69 Too many arguments for 'fun toggleTransliteration(): Unit'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/TranslateScreen.kt:51:29 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/TranslateScreen.kt:51:29 Property delegate must have a 'getValue(Nothing?, KProperty0<ERROR CLASS: Cannot 
+infer argument for type parameter T>)' method. None of the following functions is applicable:
+fun <T> State<T>.getValue(thisObj: Any?, property: KProperty<*>): T
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/TranslateScreen.kt:51:39 Unresolved reference 'currentWordRange'.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/TranslateScreen.kt:51:56 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///D:/project%20developing%20file/talky%20translate%20code%20file/app/src/main/java/com/example/offlinevoiceass
+istant/ui/TranslateScreen.kt:63:42 Unresolved reference 'getFlagForLanguage'.
+
+[Incubating] Problems report is available at: file:///D:/project%20developing%20file/talky%20translate%20code%20file/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing 
+org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.1.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 9s
+17 actionable tasks: 1 executed, 16 up-to-date
